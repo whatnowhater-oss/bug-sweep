@@ -1,0 +1,11 @@
+{
+  "name": "bug-sweep",
+  "owner": { "name": "whatnowhater-oss" },
+  "plugins": [
+    {
+      "name": "bug-sweep",
+      "source": "./",
+      "description": "A bug hunt for Claude Code that proves each bug with a failing test, fixes it, and retests until a full pass comes back clean."
+    }
+  ]
+}
